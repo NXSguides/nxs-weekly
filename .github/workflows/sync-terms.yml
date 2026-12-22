@@ -1,8 +1,8 @@
-name: Sync glossary
-# Copies the alliance glossary from the guide site once a day, so agents can read it from this repository.
+name: Sync glossary and calendar
+# Copies the alliance glossary and the event calendar from the guide site once a day, so agents can read them from this repository.
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "37 0 * * *"   # after the guide site refreshes its calendar (00:17 UTC)
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,17 +11,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Copy data/terms.js
+      - name: Copy data/terms.js and data/calendar.json
         run: |
           mkdir -p data
-          curl -fsSL "https://raw.githubusercontent.com/NXSguides/Kingshot_guideline_NXS/main/data/terms.js" -o data/terms.new
-          # keep the old copy when the download is empty or cut short
-          test "$(wc -c < data/terms.new)" -gt 50000
-          mv data/terms.new data/terms.js
-          if [ -n "$(git status --porcelain data/terms.js)" ]; then
+          base="https://raw.githubusercontent.com/NXSguides/Kingshot_guideline_NXS/main/data"
+          # keep the old copy when a download is empty or cut short
+          if curl -fsSL "$base/terms.js" -o data/terms.new && [ "$(wc -c < data/terms.new)" -gt 50000 ]; then mv data/terms.new data/terms.js; else rm -f data/terms.new; fi
+          if curl -fsSL "$base/calendar.json" -o data/calendar.new && node -e 'const c=JSON.parse(require("fs").readFileSync("data/calendar.new","utf8"));if(!(c.events&&c.events.length>10))process.exit(1)'; then mv data/calendar.new data/calendar.json; else rm -f data/calendar.new; fi
+          if [ -n "$(git status --porcelain data)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/terms.js
-            git commit -m "Glossary: daily copy from the guide site"
+            git add data
+            git commit -m "Glossary and calendar: daily copy from the guide site"
             git push
           fi
