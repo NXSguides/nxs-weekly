@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T00:21:22.520Z",
+ "updated": "2027-01-02T01:57:08.431Z",
  "timezone": "UTC",
- "from": "2027-01-01",
+ "from": "2027-01-02",
  "days": 42,
  "events": [
   {
@@ -29,20 +29,20 @@
   },
   {
    "id": "kvk",
-   "emoji": "👑",
+   "emoji": "💥",
    "name": {
-    "en": "KvK Prep & Battle Guide",
-    "zh": "KvK 準備與戰鬥指南",
-    "ko": "KvK 준비 및 전투 가이드",
-    "de": "KvK-Vorbereitungs- & Kampfguide",
-    "fr": "Guide de Préparation et Combat KvK",
-    "pt": "Guia de Preparação e Batalha KvK",
-    "tr": "KvK Hazırlık ve Savaş Rehberi",
-    "id": "Panduan Persiapan & Pertempuran KvK",
-    "ru": "Гайд по подготовке и битве KvK",
-    "th": "คู่มือเตรียมตัวและการต่อสู้ KvK",
-    "ar": "دليل استعداد وقتال KvK",
-    "es": "Guía de Preparación y Batalla KvK"
+    "en": "Kingdom of Power (KvK)",
+    "zh": "最強王國 (KvK)",
+    "ko": "최강 왕국 (KvK)",
+    "de": "Königreich der Macht (KvK)",
+    "fr": "Royaume au Pouvoir (KvK)",
+    "pt": "Reino de Poder (KvK)",
+    "tr": "En Güçlü Krallık (KvK)",
+    "id": "Kerajaan Kekuatan (KvK)",
+    "ru": "«Мощь государств» (KvK)",
+    "th": "อาณาจักรแห่งอำนาจ (KvK)",
+    "ar": "مملكة القوة (KvK)",
+    "es": "Reino del Poder (KvK)"
    },
    "start": "2026-12-28",
    "end": "2027-01-04",
@@ -57,104 +57,13 @@
    "id": "Treasure Cove",
    "emoji": "🏝️",
    "name": {
-    "en": "Treasure Cove",
-    "zh": "寶藏海灣",
-    "ko": "Treasure Cove",
-    "de": "Treasure Cove",
-    "fr": "Treasure Cove",
-    "pt": "Treasure Cove",
-    "tr": "Treasure Cove",
-    "id": "Treasure Cove",
-    "ru": "Treasure Cove",
-    "th": "Treasure Cove",
-    "ar": "Treasure Cove",
-    "es": "Treasure Cove"
+    "en": "Treasure Cove"
    },
    "start": "2026-12-28",
    "end": "2027-01-03",
    "days": 7,
    "fightDays": [],
    "times": {}
-  },
-  {
-   "id": "Sanctuary Battle",
-   "emoji": "🏯",
-   "name": {
-    "en": "Sanctuary Battle",
-    "zh": "遺跡爭奪",
-    "ko": "유적 쟁탈",
-    "de": "Heiligtumskampf",
-    "fr": "Bataille du Sanctuaire",
-    "pt": "Batalha do Santuário",
-    "tr": "Tapınak Savaşı",
-    "id": "Pertempuran Tempat Perlindungan",
-    "ru": "Битва за святилище",
-    "th": "การต่อสู้ชิงวิหาร",
-    "ar": "معركة المأوى",
-    "es": "Batalla de santuario"
-   },
-   "start": "2026-12-29",
-   "end": "2027-01-01",
-   "days": 4,
-   "fightDays": [
-    4
-   ],
-   "times": {}
-  },
-  {
-   "id": "Blizzard Brawl",
-   "emoji": "❄️",
-   "name": {
-    "en": "Blizzard Brawl",
-    "zh": "雪域大亂鬥",
-    "ko": "Blizzard Brawl",
-    "de": "Blizzard Brawl",
-    "fr": "Blizzard Brawl",
-    "pt": "Blizzard Brawl",
-    "tr": "Blizzard Brawl",
-    "id": "Blizzard Brawl",
-    "ru": "Blizzard Brawl",
-    "th": "Blizzard Brawl",
-    "ar": "Blizzard Brawl",
-    "es": "Blizzard Brawl"
-   },
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "days": 2,
-   "fightDays": [],
-   "times": {}
-  },
-  {
-   "id": "bear-hunt",
-   "emoji": "🐻",
-   "name": {
-    "en": "Bear Hunt",
-    "zh": "狩獵巨熊",
-    "ko": "자이언트 베어 사냥",
-    "de": "Bärenjagd",
-    "fr": "Chasse à l'Ours",
-    "pt": "Caça ao Urso",
-    "tr": "Ayı Avı",
-    "id": "Bear Hunt",
-    "ru": "Охота на медведя",
-    "th": "ล่าหมี",
-    "ar": "صيد الدببة",
-    "es": "Cacería del Oso"
-   },
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "days": 1,
-   "fightDays": [
-    1
-   ],
-   "times": {
-    "1": [
-     "13:00",
-     "19:00",
-     "22:00"
-    ]
-   },
-   "guide": "bear-hunt"
   },
   {
    "id": "Castle Battle",
@@ -182,6 +91,35 @@
    "times": {
     "1": [
      "12:00"
+    ]
+   }
+  },
+  {
+   "id": "cesares-fury",
+   "emoji": "🗡️",
+   "name": {
+    "en": "Cesares Fury",
+    "zh": "征討切薩雷",
+    "ko": "체사레 정벌",
+    "de": "Cesares Zorn",
+    "fr": "Fureur des Césarès",
+    "pt": "Fúria dos Césares",
+    "tr": "Cesares Öfkesi",
+    "id": "Cesares Fury",
+    "ru": "Ярость цесарцев",
+    "th": "โทสะของซีซาเรส",
+    "ar": "غضب سيزاريس",
+    "es": "Furia de los Cesares"
+   },
+   "start": "2027-01-02",
+   "end": "2027-01-04",
+   "days": 3,
+   "fightDays": [
+    3
+   ],
+   "times": {
+    "3": [
+     "22:35"
     ]
    }
   },
@@ -361,6 +299,29 @@
    "times": {}
   },
   {
+   "id": "Bastion Breakout",
+   "emoji": "🚩",
+   "name": {
+    "en": "Bastion Breakout",
+    "zh": "前線突襲戰",
+    "ko": "전선 돌격전",
+    "de": "Bastionsausbruch",
+    "fr": "Raid de place forte",
+    "pt": "Ruptura do Bastião",
+    "tr": "Hisar Taarruzu",
+    "id": "Gebrakan Bastion",
+    "ru": "Прорыв бастиона",
+    "th": "ฝ่าวงล้อมป้อมปราการ",
+    "ar": "اختراق الحصن",
+    "es": "Asalto a bastiones"
+   },
+   "start": "2027-01-04",
+   "end": "2027-01-10",
+   "days": 7,
+   "fightDays": [],
+   "times": {}
+  },
+  {
    "id": "Merchant Empire",
    "emoji": "🐫",
    "name": {
@@ -498,18 +459,7 @@
    "id": "Champion's Way",
    "emoji": "🛡️",
    "name": {
-    "en": "Champion's Way",
-    "zh": "英雄之路",
-    "ko": "영웅의 길",
-    "de": "Weg des Champion",
-    "fr": "Voie du Champion",
-    "pt": "Caminho do Campeão",
-    "tr": "Şampiyonun Yolu",
-    "id": "Jalur Pahlawan",
-    "ru": "Путь чемпиона",
-    "th": "วิถีแชมป์เปี้ยน",
-    "ar": "طريق البطل",
-    "es": "Camino del campeón"
+    "en": "Champion's Way"
    },
    "start": "2027-01-06",
    "end": "2027-01-08",
@@ -756,17 +706,17 @@
    "emoji": "💪",
    "name": {
     "en": "Strongest Governor",
-    "zh": "至高領主",
-    "ko": "지고의 영주",
-    "de": "Stärkster Gouverneur",
-    "fr": "Haut Gouverneur",
-    "pt": "O Governador mais Forte",
-    "tr": "En Güçlü Vali",
-    "id": "Gubernur Terkuat",
-    "ru": "Сильнейший губернатор",
-    "th": "เจ้าเมืองสุดแข็งแกร่ง",
-    "ar": "الحاكم الأقوى",
-    "es": "Gobernador Más Poderoso"
+    "zh": "最強領主",
+    "ko": "Strongest Governor",
+    "de": "Strongest Governor",
+    "fr": "Strongest Governor",
+    "pt": "Strongest Governor",
+    "tr": "Strongest Governor",
+    "id": "Strongest Governor",
+    "ru": "Strongest Governor",
+    "th": "Strongest Governor",
+    "ar": "Strongest Governor",
+    "es": "Strongest Governor"
    },
    "start": "2027-01-11",
    "end": "2027-01-17",
@@ -989,7 +939,7 @@
     "ru": "Полный вперед",
     "th": "ลุยเลย",
     "ar": "جميع القوات تهاجم",
-    "es": "Ataque Total"
+    "es": "A la batalla"
    },
    "start": "2027-01-15",
    "end": "2027-01-16",
@@ -1361,18 +1311,7 @@
    "id": "Champion's Way",
    "emoji": "🛡️",
    "name": {
-    "en": "Champion's Way",
-    "zh": "英雄之路",
-    "ko": "영웅의 길",
-    "de": "Weg des Champion",
-    "fr": "Voie du Champion",
-    "pt": "Caminho do Campeão",
-    "tr": "Şampiyonun Yolu",
-    "id": "Jalur Pahlawan",
-    "ru": "Путь чемпиона",
-    "th": "วิถีแชมป์เปี้ยน",
-    "ar": "طريق البطل",
-    "es": "Camino del campeón"
+    "en": "Champion's Way"
    },
    "start": "2027-01-20",
    "end": "2027-01-22",
@@ -1514,6 +1453,35 @@
    "guide": "bear-hunt"
   },
   {
+   "id": "cesares-fury",
+   "emoji": "🗡️",
+   "name": {
+    "en": "Cesares Fury",
+    "zh": "征討切薩雷",
+    "ko": "체사레 정벌",
+    "de": "Cesares Zorn",
+    "fr": "Fureur des Césarès",
+    "pt": "Fúria dos Césares",
+    "tr": "Cesares Öfkesi",
+    "id": "Cesares Fury",
+    "ru": "Ярость цесарцев",
+    "th": "โทสะของซีซาเรส",
+    "ar": "غضب سيزاريس",
+    "es": "Furia de los Cesares"
+   },
+   "start": "2027-01-23",
+   "end": "2027-01-25",
+   "days": 3,
+   "fightDays": [
+    3
+   ],
+   "times": {
+    "3": [
+     "22:35"
+    ]
+   }
+  },
+  {
    "id": "Officer Project",
    "emoji": "🎖️",
    "name": {
@@ -1618,18 +1586,18 @@
    "id": "kvk",
    "emoji": "👑",
    "name": {
-    "en": "KvK Prep & Battle Guide",
-    "zh": "KvK 準備與戰鬥指南",
-    "ko": "KvK 준비 및 전투 가이드",
-    "de": "KvK-Vorbereitungs- & Kampfguide",
-    "fr": "Guide de Préparation et Combat KvK",
-    "pt": "Guia de Preparação e Batalha KvK",
-    "tr": "KvK Hazırlık ve Savaş Rehberi",
-    "id": "Panduan Persiapan & Pertempuran KvK",
-    "ru": "Гайд по подготовке и битве KvK",
-    "th": "คู่มือเตรียมตัวและการต่อสู้ KvK",
-    "ar": "دليل استعداد وقتال KvK",
-    "es": "Guía de Preparación y Batalla KvK"
+    "en": "Kingdom of Power (KvK)",
+    "zh": "最強王國 (KvK)",
+    "ko": "최강 왕국 (KvK)",
+    "de": "Königreich der Macht (KvK)",
+    "fr": "Royaume au Pouvoir (KvK)",
+    "pt": "Reino de Poder (KvK)",
+    "tr": "En Güçlü Krallık (KvK)",
+    "id": "Kerajaan Kekuatan (KvK)",
+    "ru": "«Мощь государств» (KvK)",
+    "th": "อาณาจักรแห่งอำนาจ (KvK)",
+    "ar": "مملكة القوة (KvK)",
+    "es": "Reino del Poder (KvK)"
    },
    "start": "2027-01-25",
    "end": "2027-02-01",
@@ -1644,18 +1612,7 @@
    "id": "Treasure Cove",
    "emoji": "🏝️",
    "name": {
-    "en": "Treasure Cove",
-    "zh": "寶藏海灣",
-    "ko": "Treasure Cove",
-    "de": "Treasure Cove",
-    "fr": "Treasure Cove",
-    "pt": "Treasure Cove",
-    "tr": "Treasure Cove",
-    "id": "Treasure Cove",
-    "ru": "Treasure Cove",
-    "th": "Treasure Cove",
-    "ar": "Treasure Cove",
-    "es": "Treasure Cove"
+    "en": "Treasure Cove"
    },
    "start": "2027-01-25",
    "end": "2027-01-31",
@@ -1843,18 +1800,7 @@
    "id": "Blizzard Brawl",
    "emoji": "❄️",
    "name": {
-    "en": "Blizzard Brawl",
-    "zh": "雪域大亂鬥",
-    "ko": "Blizzard Brawl",
-    "de": "Blizzard Brawl",
-    "fr": "Blizzard Brawl",
-    "pt": "Blizzard Brawl",
-    "tr": "Blizzard Brawl",
-    "id": "Blizzard Brawl",
-    "ru": "Blizzard Brawl",
-    "th": "Blizzard Brawl",
-    "ar": "Blizzard Brawl",
-    "es": "Blizzard Brawl"
+    "en": "Blizzard Brawl"
    },
    "start": "2027-01-28",
    "end": "2027-01-29",
@@ -2213,18 +2159,7 @@
    "id": "Champion's Way",
    "emoji": "🛡️",
    "name": {
-    "en": "Champion's Way",
-    "zh": "英雄之路",
-    "ko": "영웅의 길",
-    "de": "Weg des Champion",
-    "fr": "Voie du Champion",
-    "pt": "Caminho do Campeão",
-    "tr": "Şampiyonun Yolu",
-    "id": "Jalur Pahlawan",
-    "ru": "Путь чемпиона",
-    "th": "วิถีแชมป์เปี้ยน",
-    "ar": "طريق البطل",
-    "es": "Camino del campeón"
+    "en": "Champion's Way"
    },
    "start": "2027-02-03",
    "end": "2027-02-05",
@@ -2471,17 +2406,17 @@
    "emoji": "💪",
    "name": {
     "en": "Strongest Governor",
-    "zh": "至高領主",
-    "ko": "지고의 영주",
-    "de": "Stärkster Gouverneur",
-    "fr": "Haut Gouverneur",
-    "pt": "O Governador mais Forte",
-    "tr": "En Güçlü Vali",
-    "id": "Gubernur Terkuat",
-    "ru": "Сильнейший губернатор",
-    "th": "เจ้าเมืองสุดแข็งแกร่ง",
-    "ar": "الحاكم الأقوى",
-    "es": "Gobernador Más Poderoso"
+    "zh": "最強領主",
+    "ko": "Strongest Governor",
+    "de": "Strongest Governor",
+    "fr": "Strongest Governor",
+    "pt": "Strongest Governor",
+    "tr": "Strongest Governor",
+    "id": "Strongest Governor",
+    "ru": "Strongest Governor",
+    "th": "Strongest Governor",
+    "ar": "Strongest Governor",
+    "es": "Strongest Governor"
    },
    "start": "2027-02-08",
    "end": "2027-02-14",
@@ -2592,7 +2527,9 @@
    "start": "2027-02-09",
    "end": "2027-02-12",
    "days": 4,
-   "fightDays": [],
+   "fightDays": [
+    4
+   ],
    "times": {}
   },
   {
@@ -2674,6 +2611,64 @@
    },
    "start": "2027-02-10",
    "end": "2027-02-10",
+   "days": 1,
+   "fightDays": [
+    1
+   ],
+   "times": {
+    "1": [
+     "13:00",
+     "19:00",
+     "22:00"
+    ]
+   },
+   "guide": "bear-hunt"
+  },
+  {
+   "id": "all-out",
+   "emoji": "🪖",
+   "name": {
+    "en": "All Out",
+    "zh": "全軍出擊",
+    "ko": "전군 출격",
+    "de": "Aufs Ganze",
+    "fr": "Tous dehors",
+    "pt": "Vai com Tudo",
+    "tr": "Topyekün",
+    "id": "Serangan Penuh",
+    "ru": "Полный вперед",
+    "th": "ลุยเลย",
+    "ar": "جميع القوات تهاجم",
+    "es": "A la batalla"
+   },
+   "start": "2027-02-12",
+   "end": "2027-02-13",
+   "days": 2,
+   "fightDays": [
+    1
+   ],
+   "times": {},
+   "guide": "all-out"
+  },
+  {
+   "id": "bear-hunt",
+   "emoji": "🐻",
+   "name": {
+    "en": "Bear Hunt",
+    "zh": "狩獵巨熊",
+    "ko": "자이언트 베어 사냥",
+    "de": "Bärenjagd",
+    "fr": "Chasse à l'Ours",
+    "pt": "Caça ao Urso",
+    "tr": "Ayı Avı",
+    "id": "Bear Hunt",
+    "ru": "Охота на медведя",
+    "th": "ล่าหมี",
+    "ar": "صيد الدببة",
+    "es": "Cacería del Oso"
+   },
+   "start": "2027-02-12",
+   "end": "2027-02-12",
    "days": 1,
    "fightDays": [
     1
